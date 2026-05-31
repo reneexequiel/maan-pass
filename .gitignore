@@ -1,0 +1,25 @@
+# Datos sensibles del usuario (NUNCA subir a repositorios publicos)
+data.db
+salt.bin
+verify.bin
+
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Salida de PyInstaller
+build/
+dist/
+*.spec
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE / editores
+.vscode/
+.idea/
+*.swp
+.DS_Store
